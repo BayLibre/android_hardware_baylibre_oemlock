@@ -1,0 +1,5 @@
+service vendor.oemlock-hal-optee /vendor/bin/hw/android.hardware.oemlock-service.optee
+    class hal
+    user system
+    group system
+    interface aidl android.hardware.oemlock.IOemLock/default

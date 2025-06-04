@@ -1,0 +1,22 @@
+cc_binary {
+    name: "android.hardware.oemlock-service.optee",
+    relative_install_path: "hw",
+    init_rc: ["android.hardware.oemlock-service.optee.rc"],
+    vintf_fragments: ["android.hardware.oemlock-service.optee.xml"],
+    vendor: true,
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "liblog",
+        "libteec",
+        "android.hardware.oemlock-V1-ndk",
+    ],
+    srcs: [
+        "OemLock.cpp",
+        "service.cpp",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}
